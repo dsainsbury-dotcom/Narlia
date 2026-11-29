@@ -211,8 +211,8 @@ window.NARLIA_CAT_PROFILES={
       "now": "blue"
     },
     "photo": "media/dante-portrait-20261101.webp",
-    "lastWeightKg": 2.7,
-    "weightDate": "2026-11-20",
+    "lastWeightKg": 2.8,
+    "weightDate": "2026-11-29",
     "weights": [
       {
         "date": "2026-10-27",
@@ -229,6 +229,10 @@ window.NARLIA_CAT_PROFILES={
       {
         "date": "2026-11-20",
         "kg": 2.7
+      },
+      {
+        "date": "2026-11-29",
+        "kg": 2.8
       }
     ],
     "gallery": [
@@ -827,8 +831,8 @@ window.NARLIA_CAT_PROFILES={
         "shared": true
       }
     ],
-    "growthChart": "media/dante-growth-chart-2026-11-20.png",
-    "weightTrendNote": "Up 0.2 kg since 16 November 2026, over 4 days. Up 1.0 kg since the first recorded weigh-in on 27 October 2026.",
+    "growthChart": "media/dante-growth-chart-2026-11-29.png",
+    "weightTrendNote": "Up 0.1 kg since 20 November 2026, over 9 days. Up 1.1 kg since the first recorded weigh-in on 27 October 2026.",
     "registrationNumber": "CS1234204",
     "colour": "Chocolate"
   },
@@ -844,8 +848,8 @@ window.NARLIA_CAT_PROFILES={
       "now": "pink"
     },
     "photo": "media/amara-portrait-20261101.webp",
-    "lastWeightKg": 2.1,
-    "weightDate": "2026-11-20",
+    "lastWeightKg": 2.2,
+    "weightDate": "2026-11-29",
     "weights": [
       {
         "date": "2026-10-27",
@@ -862,6 +866,10 @@ window.NARLIA_CAT_PROFILES={
       {
         "date": "2026-11-20",
         "kg": 2.1
+      },
+      {
+        "date": "2026-11-29",
+        "kg": 2.2
       }
     ],
     "gallery": [
@@ -1453,8 +1461,8 @@ window.NARLIA_CAT_PROFILES={
         "shared": true
       }
     ],
-    "growthChart": "media/amara-growth-chart-2026-11-20.png",
-    "weightTrendNote": "Up 0.1 kg since 16 November 2026, over 4 days. Up 0.5 kg since the first recorded weigh-in on 27 October 2026.",
+    "growthChart": "media/amara-growth-chart-2026-11-29.png",
+    "weightTrendNote": "Up 0.1 kg since 20 November 2026, over 9 days. Up 0.6 kg since the first recorded weigh-in on 27 October 2026.",
     "registrationNumber": "CS1234205",
     "colour": "Lilac"
   },
