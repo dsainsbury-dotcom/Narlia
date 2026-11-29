@@ -834,7 +834,12 @@ window.NARLIA_CAT_PROFILES={
     "growthChart": "media/dante-growth-chart-2026-11-29.png",
     "weightTrendNote": "Up 0.1 kg since 20 November 2026, over 9 days. Up 1.1 kg since the first recorded weigh-in on 27 October 2026.",
     "registrationNumber": "CS1234204",
-    "colour": "Chocolate"
+    "colour": "Chocolate",
+    "vaccinations": {
+      "lastDate": "2026-10-27",
+      "nextDueDate": "2027-10-27",
+      "intervalMonths": 12
+    }
   },
   "amara": {
     "name": "Amara",
@@ -1464,7 +1469,12 @@ window.NARLIA_CAT_PROFILES={
     "growthChart": "media/amara-growth-chart-2026-11-29.png",
     "weightTrendNote": "Up 0.1 kg since 20 November 2026, over 9 days. Up 0.6 kg since the first recorded weigh-in on 27 October 2026.",
     "registrationNumber": "CS1234205",
-    "colour": "Lilac"
+    "colour": "Lilac",
+    "vaccinations": {
+      "lastDate": "2026-10-27",
+      "nextDueDate": "2027-10-27",
+      "intervalMonths": 12
+    }
   },
   "kittenWatch": {
     "youtubeUrl": "https://www.youtube.com/watch?v=JYi3p7YqbNI"
