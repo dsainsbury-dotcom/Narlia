@@ -197,7 +197,17 @@ window.NARLIA_CAT_PROFILES={
         "shared": false,
         "originalFilename": "IMG_0274.jpeg"
       }
-    ]
+    ],
+    "weights": [
+      {
+        "date": "2026-12-02",
+        "kg": 2.7
+      }
+    ],
+    "lastWeightKg": 2.7,
+    "weightDate": "2026-12-02",
+    "growthChart": "media/narlia-weight-chart-2026-12-02.png",
+    "weightTrendNote": "First recorded weigh-in, 2 December 2026."
   },
   "dante": {
     "name": "Dante",
@@ -211,8 +221,8 @@ window.NARLIA_CAT_PROFILES={
       "now": "blue"
     },
     "photo": "media/dante-portrait-20261101.webp",
-    "lastWeightKg": 2.8,
-    "weightDate": "2026-11-29",
+    "lastWeightKg": 2.9,
+    "weightDate": "2026-12-02",
     "weights": [
       {
         "date": "2026-10-27",
@@ -233,6 +243,10 @@ window.NARLIA_CAT_PROFILES={
       {
         "date": "2026-11-29",
         "kg": 2.8
+      },
+      {
+        "date": "2026-12-02",
+        "kg": 2.9
       }
     ],
     "gallery": [
@@ -831,8 +845,8 @@ window.NARLIA_CAT_PROFILES={
         "shared": true
       }
     ],
-    "growthChart": "media/dante-growth-chart-2026-11-29.png",
-    "weightTrendNote": "Up 0.1 kg since 20 November 2026, over 9 days. Up 1.1 kg since the first recorded weigh-in on 27 October 2026.",
+    "growthChart": "media/dante-weight-chart-2026-12-02.png",
+    "weightTrendNote": "Up 0.1 kg since 29 November 2026, over 3 days.",
     "registrationNumber": "CS1234204",
     "colour": "Chocolate",
     "vaccinations": {
@@ -853,8 +867,8 @@ window.NARLIA_CAT_PROFILES={
       "now": "pink"
     },
     "photo": "media/amara-portrait-20261101.webp",
-    "lastWeightKg": 2.2,
-    "weightDate": "2026-11-29",
+    "lastWeightKg": 2.3,
+    "weightDate": "2026-12-02",
     "weights": [
       {
         "date": "2026-10-27",
@@ -875,6 +889,10 @@ window.NARLIA_CAT_PROFILES={
       {
         "date": "2026-11-29",
         "kg": 2.2
+      },
+      {
+        "date": "2026-12-02",
+        "kg": 2.3
       }
     ],
     "gallery": [
@@ -1466,8 +1484,8 @@ window.NARLIA_CAT_PROFILES={
         "shared": true
       }
     ],
-    "growthChart": "media/amara-growth-chart-2026-11-29.png",
-    "weightTrendNote": "Up 0.1 kg since 20 November 2026, over 9 days. Up 0.6 kg since the first recorded weigh-in on 27 October 2026.",
+    "growthChart": "media/amara-weight-chart-2026-12-02.png",
+    "weightTrendNote": "Up 0.1 kg since 29 November 2026, over 3 days.",
     "registrationNumber": "CS1234205",
     "colour": "Lilac",
     "vaccinations": {
