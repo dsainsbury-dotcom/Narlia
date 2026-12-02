@@ -1,0 +1,8 @@
+{
+  "excludedDays": [
+    {
+      "date": "2026-12-02",
+      "reason": "Narlia travelled to the vet with her owner. Exclude the whole day from GPS distance, range, maps, heatmaps, records and rolling infographic. Raw GPX retained privately in Google Drive."
+    }
+  ]
+}
