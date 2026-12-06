@@ -1,6 +1,7 @@
 (()=>{
 'use strict';
-const build='20261101-shared-cat-gps-2',cats=window.NARLIA_CAT_PROFILES,gps=window.CAT_GPS_DATA;
+if(new URLSearchParams(location.search).get('embedded')==='1')return;
+const build='20261206-three-trackers-1',cats=window.NARLIA_CAT_PROFILES,gps=window.CAT_GPS_DATA;
 const ids=['narlia','dante','amara'];
 const views=[
  ['infographic','Infographic','Recent and all-time activity will appear here after tracking starts.'],
@@ -55,7 +56,7 @@ function init(){
  ids.forEach(id=>{
   const b=el('button',{'type':'button','class':'gps-select-cat','data-gps-cat':id,'aria-pressed':String(id===selected)});
   if(cats[id].photo)b.append(el('img',{'src':cats[id].photo,'alt':id==='narlia'?'Narlia, brown tabby with white paws':cats[id].name,'loading':'lazy'}));
-  const text=el('span');text.append(el('strong',{},cats[id].name),el('small',{},id==='narlia'?'GPS active':'Awaiting tracker'));b.append(text);
+  const text=el('span');text.append(el('strong',{},cats[id].name),el('small',{},gps[id].trackerId?'GPS active':'Awaiting tracker'));b.append(text);
   b.addEventListener('click',()=>{selected=id;window.showPage(view);});selectors.append(b);
  });
  shell.append(selectors);
@@ -78,7 +79,7 @@ function init(){
   selectors.querySelectorAll('[data-gps-cat]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gpsCat===selected)));
   title.textContent=cats[selected].name+'’s GPS Dashboard';
   const record=gps[selected];
-  status.textContent=selected==='narlia'?'GPS active · Narlia’s own filtered tracking history':record.trackerId?'Tracker connected · Awaiting verified GPS history':'Awaiting tracker · No GPS history yet';
+  status.textContent='GPS active · Tracker '+record.trackerId+' · '+(selected==='narlia'?'Narlia’s filtered lifetime history':'Tracking started 6 December 2026');
   buttons.forEach(b=>{
    const active=inGPS&&b.dataset.page===view;
    b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active));
@@ -96,11 +97,13 @@ function init(){
    view=id;
    if(selected==='narlia')original(id);
    else{
-    const v=views.find(v=>v[0]===id),record=gps[selected];
-    pending.replaceChildren();
-    const box=el('div',{'class':'gps-empty'});
-    box.append(el('div',{'class':'cat-kicker'},cats[selected].name+' / '+v[1]),el('h2',{},record.trackerId?'Awaiting verified GPS history':'Awaiting tracker'),el('p',{},v[2]),el('p',{},'This space belongs to '+cats[selected].name+'. No GPS history has been recorded here. Profiles, dated weights and real photo galleries are available now.'));
-    pending.append(box);pending.setAttribute('aria-labelledby','gps-tab-'+id);original('gps-awaiting');
+    let frame=pending.querySelector('iframe');
+    if(!frame||frame.dataset.cat!==selected){
+     frame=el('iframe',{title:cats[selected].name+' GPS dashboard','data-cat':selected,style:'width:100%;height:1500px;border:0;display:block',src:'index.html?tracker='+selected+'&embedded=1&view='+view+'&v=1.0.17'});
+     pending.replaceChildren(frame);
+     frame.addEventListener('load',()=>{try{frame.contentWindow.showPage(view)}catch(e){}});
+    }else{try{frame.contentWindow.showPage(view)}catch(e){}}
+    pending.setAttribute('aria-labelledby','gps-tab-'+id);original('gps-awaiting');
    }
   }else original(id);
   refresh();
@@ -115,6 +118,7 @@ function init(){
   const card=document.querySelector('#cats [data-cat="'+profile(id)+'"]')?.closest('.cat-card');
   if(card){const b=el('button',{'type':'button','class':'cat-button','style':'margin-top:10px'},'Open '+cats[id].name+'’s GPS');b.onclick=()=>{selected=id;window.showPage(view);};card.append(b);}
  });
+ window.addEventListener('message',event=>{const frame=pending.querySelector('iframe');if(event.origin!==location.origin||event.source!==frame?.contentWindow)return;if(event.data?.type==='cat-gps-height')frame.style.height=Math.max(700,Math.min(20000,event.data.height))+'px';if(event.data?.type==='cat-gps-view'&&isView(event.data.view)){view=event.data.view;refresh();}});
  window.CAT_GPS_NAVIGATION={build,get selectedCat(){return selected;},get selectedView(){return view;}};
  window.CAT_GPS_DIRECTORY_BUILD=build;
  window.showPage('cats');
