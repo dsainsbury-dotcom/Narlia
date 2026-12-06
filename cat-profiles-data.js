@@ -925,7 +925,12 @@ window.NARLIA_CAT_PROFILES={
       "policyLast4": "9286",
       "confirmedDate": "2026-12-06"
     },
-    "microchipLast4": "4666"
+    "microchipLast4": "4666",
+    "finderTag": {
+      "provider": "Petdatabase",
+      "code": "EPKKTB",
+      "public": true
+    }
   },
   "amara": {
     "currentCollar": "Lilac GPS collar from 6 December 2026",
@@ -1601,7 +1606,12 @@ window.NARLIA_CAT_PROFILES={
       "policyLast4": "9189",
       "confirmedDate": "2026-12-06"
     },
-    "microchipLast4": "4667"
+    "microchipLast4": "4667",
+    "finderTag": {
+      "provider": "Petdatabase",
+      "code": "MLLHPL",
+      "public": true
+    }
   },
   "kittenWatch": {
     "youtubeUrl": "https://www.youtube.com/watch?v=JYi3p7YqbNI"
