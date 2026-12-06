@@ -883,7 +883,25 @@ window.NARLIA_CAT_PROFILES={
       "intervalMonths": 12
     },
     "gps": true,
-    "tracker": "EUVYAJTZ"
+    "tracker": "EUVYAJTZ",
+    "events": [
+      {
+        "id": "neutering-assessment-20261212",
+        "date": "2026-12-12",
+        "time": "11:00",
+        "timeZone": "Europe/London",
+        "title": "Neutering assessment",
+        "status": "Scheduled",
+        "note": "Vet appointment at 11am to check suitability for neutering. Owner reports both testicles are visible and Dante is nearly 3 kg. Last measured weight: 2.9 kg on 2 December 2026."
+      },
+      {
+        "id": "neutering-planned-20261218",
+        "date": "2026-12-18",
+        "title": "Planned neutering operation",
+        "status": "Provisional \u2014 subject to vet approval",
+        "note": "Planned for Friday 18 December, subject to the vet confirming suitability, including age of at least four months, weight over 2 kg and testicular assessment. Not yet recorded as completed."
+      }
+    ]
   },
   "amara": {
     "currentCollar": "Lilac GPS collar from 6 December 2026",

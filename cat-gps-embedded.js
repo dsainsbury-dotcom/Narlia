@@ -7,8 +7,8 @@
  if(heat&&!heat._catVisibilityGuard){const redraw=heat._redraw;heat._redraw=function(){const container=this._map?.getContainer();if(!container?.clientWidth||!container?.clientHeight||!this._canvas?.width||!this._canvas?.height){this._frame=null;return this;}return redraw.apply(this,arguments);};heat._catVisibilityGuard=true;}
  const style=document.createElement('style');
  style.textContent='header,body>nav,#cat-gps-navigation{display:none!important}html,body{margin:0;overflow-x:hidden}main{padding-top:8px!important}';document.head.append(style);
- const show=window.showPage;
- window.showPage=function(id){show(id);parent.postMessage({type:'cat-gps-view',view:id},location.origin);setTimeout(size,200)};
+ const show=window.showPage;let started=false;
+ window.showPage=function(id){show(id);if(started)parent.postMessage({type:'cat-gps-view',view:id},location.origin);setTimeout(size,200)};
  function size(){parent.postMessage({type:'cat-gps-height',height:Math.ceil(document.documentElement.scrollHeight)},location.origin)}
  function patch(){
   document.querySelectorAll('.logo,.petavatar').forEach(image=>{if(image.tagName==='IMG')image.src='media/'+cat+'-portrait-20261101.webp';else if(!image.querySelector('img')){const img=document.createElement('img');img.src='media/'+cat+'-portrait-20261101.webp';img.alt=DATA.cat;img.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%';image.replaceChildren(img);}image.setAttribute('aria-label',DATA.cat);});
@@ -25,7 +25,7 @@
   if(DATA.days.length<2){const summary=document.getElementById('trendSummary');if(summary)summary.textContent='Tracking started '+DATA.start+'. More tracked days are needed to compare activity over time.';}
   size();
  }
- function init(){window.showPage(params.get('view')||'infographic');patch();[400,1500,3000].forEach(ms=>setTimeout(patch,ms));if(window.ResizeObserver)new ResizeObserver(size).observe(document.querySelector('main'));}
+ function init(){window.showPage(params.get('view')||'infographic');started=true;patch();[400,1500,3000].forEach(ms=>setTimeout(patch,ms));if(window.ResizeObserver)new ResizeObserver(size).observe(document.querySelector('main'));}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
  window.CAT_GPS_ACTIVE={cat,trackerId:DATA.tracker};
 })();
