@@ -1,3 +1,6 @@
+// A map can be removed while Leaflet's zoom transition callback is queued.
+// Ignore that callback after remove() has deleted its pane.
+(()=>{const proto=window.L?.Map?.prototype;if(!proto||proto._narliaRemovedMapZoomGuard)return;const finish=proto._onZoomTransitionEnd;if(typeof finish!=='function')return;proto._onZoomTransitionEnd=function(){if(!this._mapPane){this._animatingZoom=false;return;}return finish.apply(this,arguments);};proto._narliaRemovedMapZoomGuard=true;})();
 (()=>{
   const BUILD='20260830-ui-fixes-6';
   function hideHotspots(){
