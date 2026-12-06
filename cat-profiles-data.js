@@ -223,7 +223,8 @@ window.NARLIA_CAT_PROFILES={
         "status": "Vet findings reported by owner \u2014 treatment decision pending",
         "note": "Returned to the vet on Friday 4 December for blood tests. Results were otherwise reported as reassuring, but the vet said Narlia was hyperthyroid. The vet discussed treatment with tablets; this has not yet been confirmed or recorded as started."
       }
-    ]
+    ],
+    "microchipLast4": "9640"
   },
   "dante": {
     "currentCollar": "Light brown GPS collar from 6 December 2026",
@@ -917,7 +918,14 @@ window.NARLIA_CAT_PROFILES={
         "status": "Provisional \u2014 subject to vet approval",
         "note": "Planned for Friday 18 December, subject to the vet confirming suitability, including age of at least four months, weight over 2 kg and testicular assessment. Not yet recorded as completed."
       }
-    ]
+    ],
+    "insurance": {
+      "provider": "Petplan",
+      "status": "Covered",
+      "policyLast4": "9286",
+      "confirmedDate": "2026-12-06"
+    },
+    "microchipLast4": "4666"
   },
   "amara": {
     "currentCollar": "Lilac GPS collar from 6 December 2026",
@@ -1586,7 +1594,14 @@ window.NARLIA_CAT_PROFILES={
       "intervalMonths": 12
     },
     "gps": true,
-    "tracker": "CSZKTHCW"
+    "tracker": "CSZKTHCW",
+    "insurance": {
+      "provider": "Petplan",
+      "status": "Covered",
+      "policyLast4": "9189",
+      "confirmedDate": "2026-12-06"
+    },
+    "microchipLast4": "4667"
   },
   "kittenWatch": {
     "youtubeUrl": "https://www.youtube.com/watch?v=JYi3p7YqbNI"
