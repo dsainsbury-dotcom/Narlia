@@ -207,7 +207,23 @@ window.NARLIA_CAT_PROFILES={
     "lastWeightKg": 2.7,
     "weightDate": "2026-12-02",
     "growthChart": "media/narlia-weight-chart-2026-12-02.png",
-    "weightTrendNote": "First recorded weigh-in, 2 December 2026."
+    "weightTrendNote": "First recorded weigh-in, 2 December 2026.",
+    "events": [
+      {
+        "id": "vet-check-20261203",
+        "date": "2026-12-03",
+        "title": "Vet check-up after feeling unwell",
+        "status": "Completed \u2014 owner report",
+        "note": "Narlia was poorly again and went to the vet for a check-up. All seemed OK and the vet was happy. She came home with Gabapentin; medication name confirmed by owner."
+      },
+      {
+        "id": "blood-tests-20261204",
+        "date": "2026-12-04",
+        "title": "Blood tests and reported hyperthyroidism",
+        "status": "Vet findings reported by owner \u2014 treatment decision pending",
+        "note": "Returned to the vet on Friday 4 December for blood tests. Results were otherwise reported as reassuring, but the vet said Narlia was hyperthyroid. The vet discussed treatment with tablets; this has not yet been confirmed or recorded as started."
+      }
+    ]
   },
   "dante": {
     "currentCollar": "Light brown GPS collar from 6 December 2026",
