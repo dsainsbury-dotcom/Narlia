@@ -1,18 +1,15 @@
 # Narlia's World
 
-Latest data: 23 Aug 2026
+Current app release: **v1.0.29** (6 December 2026).
 
-Front infographic: rolling 7 days (17 Aug 2026 to 23 Aug 2026).
-Lifetime Story: 11 Aug 2026 to 23 Aug 2026.
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.29#litter-tray)
 
-## Automatic upload test
+The litter-tray section records deodorizer installation and replacement dates, the observed intervals and days since the latest change. The first recorded interval is 6 November to 6 December 2026: 30 days. Future changes are added after the owner supplies a replacement date. One interval does not establish an empty date or a replacement deadline.
 
-Processed `export (5)(2).gpx` on 23 Aug 2026.
+The existing cat profiles, galleries, separate GPS dashboards, satellite maps and KatKin tracker remain available. KatKin reordering is based on available freezer space.
 
-- Uploaded GPS fixes: 43
-- Existing overlapping timestamps: 43
-- New timestamps added: 0
-- Lifetime filtered movement remains: 5.48 km
-- Clean lifetime GPS fixes remain: 954
+## Historical import test — 23 August 2026
 
-GitHub write test: successful.
+The following figures describe the old upload test only; they are not the current dashboard totals.
+
+Processed `export (5)(2).gpx` on 23 August 2026: 43 uploaded fixes, 43 overlapping timestamps, no new timestamps, 954 clean lifetime fixes and 5.48 km filtered movement at that time.
