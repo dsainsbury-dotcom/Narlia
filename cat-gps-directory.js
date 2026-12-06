@@ -99,7 +99,7 @@ function init(){
    else{
     let frame=pending.querySelector('iframe');
     if(!frame||frame.dataset.cat!==selected){
-     frame=el('iframe',{title:cats[selected].name+' GPS dashboard','data-cat':selected,style:'width:100%;height:1500px;border:0;display:block',src:'index.html?tracker='+selected+'&embedded=1&view='+view+'&v=1.0.24'});
+     frame=el('iframe',{title:cats[selected].name+' GPS dashboard','data-cat':selected,style:'width:100%;height:1500px;border:0;display:block',src:'index.html?tracker='+selected+'&embedded=1&view='+view+'&v=1.0.25'});
      pending.replaceChildren(frame);
      frame.addEventListener('load',()=>{try{frame.contentWindow.showPage(view)}catch(e){}});
     }else{try{frame.contentWindow.showPage(view)}catch(e){}}

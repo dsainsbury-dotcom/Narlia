@@ -224,7 +224,15 @@ window.NARLIA_CAT_PROFILES={
         "note": "Returned to the vet on Friday 4 December for blood tests. Results were otherwise reported as reassuring, but the vet said Narlia was hyperthyroid. The vet discussed treatment with tablets; this has not yet been confirmed or recorded as started."
       }
     ],
-    "microchipLast4": "9640"
+    "microchipLast4": "9640",
+    "celebrationBirthday": {
+      "month": 1,
+      "day": 23,
+      "anchorYear": 2027,
+      "ageAtAnchor": 16,
+      "estimated": true,
+      "note": "Owner-chosen celebration date; exact birthday unknown."
+    }
   },
   "dante": {
     "currentCollar": "Light brown GPS collar from 6 December 2026",
