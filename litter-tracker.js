@@ -10,7 +10,7 @@ const records=Object.freeze([
 const logs=Object.freeze({
  deodorizer:records,
  bin:Object.freeze([Object.freeze({date:'2026-12-08',type:'emptied',label:'Poo bin emptied'})]),
- litter:Object.freeze([]),
+ litter:Object.freeze([Object.freeze({date:'2026-12-08',type:'top-up',label:'Litter topped up',grams:1200})]),
  freshener:Object.freeze([Object.freeze({date:'2026-12-03',type:'replaced',label:'Poo-bin freshener changed'})])
 });
 const day=s=>Date.parse(s+'T00:00:00Z');
