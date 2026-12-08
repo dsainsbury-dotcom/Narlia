@@ -11,7 +11,7 @@ const logs=Object.freeze({
  deodorizer:records,
  bin:Object.freeze([Object.freeze({date:'2026-12-08',type:'emptied',label:'Poo bin emptied'})]),
  litter:Object.freeze([]),
- freshener:Object.freeze([])
+ freshener:Object.freeze([Object.freeze({date:'2026-12-03',type:'replaced',label:'Poo-bin freshener changed'})])
 });
 const day=s=>Date.parse(s+'T00:00:00Z');
 const fmt=s=>new Date(day(s)).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
