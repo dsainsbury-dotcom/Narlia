@@ -30,7 +30,7 @@ function init(){
  <section class="cat-panel" style="margin-top:16px"><h3>Box selections &amp; data checks</h3><p>Supplier menu-change messages listed 42 meals for Amara and 28 for Narlia on 20 November, and 42 each for the two listed plans on 24 November. These are menu selections, not extra received deliveries, so they are excluded from current stock.</p><p class="cat-muted">Reconciled against available messages from both authorised accounts and owner confirmation on 6 December 2026. Account details, order references and original email evidence are kept privately. Cancelled plans and replacements are not treated as new paid orders.</p></section>`;
  }
  render();document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});setInterval(()=>{if(summary().today!==page.dataset.day){render();page.dataset.day=summary().today;}},60000);
- if(!document.querySelector('script[data-litter-tracker]')){const script=document.createElement('script');script.dataset.litterTracker='';script.src='litter-tracker.js?v=20261206-v1.0.29';document.head.append(script);}
+ if(!document.querySelector('script[data-litter-tracker]')){const script=document.createElement('script');script.dataset.litterTracker='';script.src='litter-tracker.js?v=20261208-v1.0.30';document.head.append(script);}
  if(location.hash==='#katkin')window.showPage('katkin');
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();setTimeout(init,250);

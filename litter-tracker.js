@@ -1,19 +1,48 @@
 (()=>{
 'use strict';
 if(new URLSearchParams(location.search).get('embedded')==='1')return;
+// Record only owner-confirmed dates, actions and quantities. A refill with no
+// measured quantity still counts as a top-up, but is excluded from the total.
 const records=Object.freeze([
  Object.freeze({date:'2026-11-06',type:'installed',label:'First deodorizer installed'}),
  Object.freeze({date:'2026-12-06',type:'replaced',label:'Deodorizer replaced'})
 ]);
+const logs=Object.freeze({
+ deodorizer:records,
+ bin:Object.freeze([Object.freeze({date:'2026-12-08',type:'emptied',label:'Poo bin emptied'})]),
+ litter:Object.freeze([]),
+ freshener:Object.freeze([])
+});
 const day=s=>Date.parse(s+'T00:00:00Z');
 const fmt=s=>new Date(day(s)).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const days=n=>n+' '+(n===1?'day':'days');
+const kg=n=>new Intl.NumberFormat('en-GB',{maximumFractionDigits:3}).format(n/1000)+' kg';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function londonToday(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return `${p.year}-${p.month}-${p.day}`;}
-function summary(today=londonToday()){
- const intervals=records.slice(1).map((r,i)=>(day(r.date)-day(records[i].date))/86400000);
- const latest=records[records.length-1];
- return {today,latest:latest.date,elapsedDays:Math.max(0,Math.floor((day(today)-day(latest.date))/86400000)),intervals,completedIntervals:intervals.length,averageDays:intervals.length?intervals.reduce((a,b)=>a+b,0)/intervals.length:null,nextReplacementDate:null};
+function summarize(events,today=londonToday()){
+ const sorted=[...events].sort((a,b)=>a.date.localeCompare(b.date));
+ const intervals=sorted.slice(1).map((r,i)=>(day(r.date)-day(sorted[i].date))/86400000);
+ const latest=sorted.at(-1)?.date??null;
+ const measured=sorted.filter(r=>Number.isFinite(r.grams)&&r.grams>0);
+ return {today,latest,elapsedDays:latest?Math.max(0,Math.floor((day(today)-day(latest))/86400000)):null,intervals,completedIntervals:intervals.length,averageDays:intervals.length?intervals.reduce((a,b)=>a+b,0)/intervals.length:null,recordCount:sorted.length,measuredCount:measured.length,grams:measured.reduce((s,r)=>s+r.grams,0),nextReplacementDate:null};
 }
-window.NARLIA_LITTER_TRACKER={records,summary};
+const summary=(today=londonToday())=>summarize(records,today);
+const trackerInfo=[
+ {id:'bin',title:'Poo bin',description:'For the tray shared by Dante and Amara. Emptying the bin and changing the liner can be logged separately.',empty:'No bin activity recorded yet.'},
+ {id:'litter',title:'Litter top-ups',description:'Log a top-up whenever the litter gets low. Include the amount if you know it; an unmeasured top-up still gets a date.',empty:'No litter top-ups recorded yet.'},
+ {id:'freshener',title:'Poo-bin freshener',description:'Log changes to the freshener used for the waste bin. This is separate from the tray deodorizer.',empty:'No poo-bin freshener changes recorded yet.'},
+ {id:'deodorizer',title:'Tray deodorizer',description:'The tray does not tell us when the deodorizer ran out. These intervals measure the time between recorded changes.',empty:'No deodorizer changes recorded yet.'}
+];
+function renderTracker(meta){
+ const items=[...logs[meta.id]].sort((a,b)=>a.date.localeCompare(b.date));
+ const s=summarize(items);
+ const avg=s.averageDays===null?'After two entries':days(Math.round(s.averageDays*10)/10);
+ const history=items.length?`<ol class="lt-history">${items.map((r,i)=>`<li><time datetime="${esc(r.date)}">${fmt(r.date)}</time><strong>${esc(r.label)}</strong>${meta.id==='litter'?'<p class="cat-muted lt-note">'+(Number.isFinite(r.grams)&&r.grams>0?kg(r.grams)+' added':'Amount not measured')+'</p>':''}${i?`<p class="cat-muted lt-note">${s.intervals[i-1]===0?'Same day as the previous entry':days(s.intervals[i-1])+' since the previous entry'}</p>`:''}</li>`).reverse().join('')}</ol>`:`<p class="cat-muted lt-empty">${meta.empty}</p>`;
+ const measure=meta.id==='litter'?`<div class="cat-line"><span>Measured litter added</span><b>${s.measuredCount?kg(s.grams):'None measured'}</b></div>${s.measuredCount<s.recordCount?`<p class="cat-muted lt-note">Total excludes ${s.recordCount-s.measuredCount} unmeasured top-up(s).</p>`:''}`:'';
+ const gap=meta.id==='deodorizer'&&s.completedIntervals===1?'First recorded interval':'Average gap';
+ return `<section class="cat-panel lt-tracker" id="litter-${meta.id}" aria-labelledby="litter-${meta.id}-title"><h3 id="litter-${meta.id}-title">${meta.title}</h3><p>${meta.description}</p><div class="cat-line"><span>Last logged</span><b>${s.latest?fmt(s.latest):'Not recorded'}</b></div><div class="cat-line"><span>Time since last entry</span><b>${s.elapsedDays===null?'Not yet known':days(s.elapsedDays)}</b></div><div class="cat-line"><span>${gap}</span><b>${avg}</b></div>${measure}<h4>History</h4>${history}</section>`;
+}
+window.NARLIA_LITTER_TRACKER={records,logs,summary,summarize};
 function init(){
  if(document.getElementById('litter-tray'))return;
  const main=document.querySelector('main'),nav=document.querySelector('nav');
@@ -21,19 +50,16 @@ function init(){
  const show=window.showPage;
  window.showPage=function(id){document.body.dataset.litterActive=String(id==='litter-tray');return show.apply(this,arguments);};
  const style=document.createElement('style');
- style.textContent=`body[data-litter-active="true"] #cat-gps-navigation{display:none!important}#litter-tray{max-width:1450px}#litter-tray .lt-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}#litter-tray .lt-value{font-size:clamp(1.35rem,3vw,2rem);font-weight:750;color:#eaf5ff;margin:10px 0}#litter-tray .lt-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;margin:18px 0}#litter-tray p{line-height:1.65}#litter-tray .lt-history{list-style:none;margin:0;padding:0}#litter-tray .lt-history li{padding:18px 0 18px 20px;border-left:3px solid #5aa9d4;position:relative;margin-left:5px}#litter-tray .lt-history li:before{content:'';position:absolute;left:-7px;top:23px;width:11px;height:11px;border-radius:50%;background:#81caff}#litter-tray .lt-history time{display:block;color:#81caff;font-size:1rem;font-weight:700;margin-bottom:8px}#litter-tray .lt-history strong{display:block;font-size:1.1rem}#litter-tray .lt-note{margin:8px 0 0}#litter-tray .cat-kicker{color:#81caff}#litter-tray .cat-line{font-size:1rem;flex-wrap:wrap}#litter-tray .lt-layout .cat-panel{height:fit-content}@media(max-width:800px){#litter-tray .lt-layout{grid-template-columns:1fr}}@media(max-width:600px){#litter-tray .lt-metrics{grid-template-columns:1fr}}`;
+ style.textContent=`body[data-litter-active="true"] #cat-gps-navigation{display:none!important}#litter-tray{max-width:1450px}#litter-tray .lt-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0}#litter-tray .lt-value{font-size:clamp(1.35rem,3vw,2rem);font-weight:750;color:#eaf5ff;margin:10px 0}#litter-tray .lt-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}#litter-tray p{line-height:1.65}#litter-tray .lt-history{list-style:none;margin:0;padding:0}#litter-tray .lt-history li{padding:18px 0 18px 20px;border-left:3px solid #5aa9d4;position:relative;margin-left:5px}#litter-tray .lt-history li:before{content:'';position:absolute;left:-7px;top:23px;width:11px;height:11px;border-radius:50%;background:#81caff}#litter-tray .lt-history time{display:block;color:#81caff;font-size:1rem;font-weight:700;margin-bottom:8px}#litter-tray .lt-history strong{display:block;font-size:1.1rem}#litter-tray .lt-note{margin:8px 0 0}#litter-tray .cat-kicker{color:#81caff}#litter-tray .cat-line{font-size:1rem;flex-wrap:wrap}#litter-tray .lt-layout .cat-panel{height:100%;min-width:0}#litter-tray .lt-tracker h4{margin:18px 0 10px}#litter-tray .lt-entry-help{margin:20px 0}@media(max-width:800px){#litter-tray .lt-layout{grid-template-columns:1fr}}@media(max-width:600px){#litter-tray .lt-metrics{grid-template-columns:1fr}}`;
  document.head.append(style);
  const page=document.createElement('section');page.id='litter-tray';page.className='page';main.append(page);
  const button=document.createElement('button');button.type='button';button.className='tab';button.dataset.page='litter-tray';button.textContent='Litter tray';button.onclick=()=>window.showPage('litter-tray');nav.append(button);
  const overview=document.createElement('section');overview.className='cat-panel';overview.style.marginTop='18px';
- overview.innerHTML='<h3>Litter tray · deodorizer log</h3><p>Replacement dates and the time between changes. First recorded interval: 30 days.</p><button class="cat-button" type="button">Open litter-tray log</button>';
+ overview.innerHTML='<h3>Litter-tray care</h3><p>Poo-bin activity, litter top-ups, freshener and deodorizer history.</p><button class="cat-button" type="button">Open litter-tray trackers</button>';
  overview.querySelector('button').onclick=()=>window.showPage('litter-tray');document.querySelector('#cats .cat-cards')?.after(overview);
  function render(){
-  const s=summary();page.dataset.day=s.today;
-  page.innerHTML=`<div class="cat-kicker">Household care · Narlia, Dante &amp; Amara</div><h2 class="cat-head">Litter tray · deodorizer log</h2><p class="cat-lede">A record of each change, so we can learn how long a deodorizer lasts in your tray.</p>
-  <div class="lt-metrics"><div class="cat-panel"><div class="cat-kicker">Last replaced</div><div class="lt-value">${fmt(s.latest)}</div><p class="cat-muted lt-note">Current deodorizer installed</p></div><div class="cat-panel"><div class="cat-kicker">Time since replacement</div><div class="lt-value">${s.elapsedDays} ${s.elapsedDays===1?'day':'days'}</div><p class="cat-muted lt-note">Calendar days · not a level indicator</p></div><div class="cat-panel"><div class="cat-kicker">First recorded interval</div><div class="lt-value">${s.intervals[0]} days</div><p class="cat-muted lt-note">6 November to 6 December 2026</p></div></div>
-  <div class="lt-layout"><section class="cat-panel"><h3>Installation &amp; replacement history</h3><ol class="lt-history">${records.map((r,i)=>`<li><time datetime="${r.date}">${fmt(r.date)}</time><strong>${r.label}</strong><p class="cat-muted lt-note">${i?`${s.intervals[i-1]} days after the previous installation.`:'Starting point for the replacement log.'}</p></li>`).join('')}</ol><p class="cat-muted">Dates confirmed by Darren on 6 December 2026.</p></section>
-  <section class="cat-panel"><h3>What we know so far</h3><div class="cat-line"><span>Completed intervals</span><b>${s.completedIntervals}</b></div><div class="cat-line"><span>Next replacement</span><b>Not set</b></div><p>The tray does not indicate when the deodorizer is empty. The 30-day interval tells us when it was changed; it does not establish the day it ran out.</p><p>One interval is a starting point. More replacements will help establish the usual range and average time between changes.</p><h3>Record the next replacement</h3><p>Tell me the replacement date in our chat. I’ll add it to this history, calculate the new interval and update the saved Google Drive log.</p></section></div>`;
+  page.dataset.day=londonToday();
+  page.innerHTML=`<div class="cat-kicker">Household care · Dante &amp; Amara</div><h2 class="cat-head">Litter-tray trackers</h2><p class="cat-lede">Four separate logs so you can see what gets used and how often it needs attention.</p><div class="lt-layout">${trackerInfo.map(renderTracker).join('')}</div><section class="cat-panel lt-entry-help"><h3>Log the next change</h3><p>Tell Linda in chat what you did and when. For a litter top-up, include the amount if you measured it.</p></section>`;
  }
  render();
  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&summary().today!==page.dataset.day)render();});
