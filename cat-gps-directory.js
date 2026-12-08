@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
 if(new URLSearchParams(location.search).get('embedded')==='1')return;
-const build='20261206-three-trackers-1',cats=window.NARLIA_CAT_PROFILES,gps=window.CAT_GPS_DATA;
+const build='20261208-v1.0.31-three-cat-gps',cats=window.NARLIA_CAT_PROFILES,gps=window.CAT_GPS_DATA;
 const ids=['narlia','dante','amara'];
 const views=[
  ['infographic','Infographic','Recent and all-time activity will appear here after tracking starts.'],
@@ -99,7 +99,7 @@ function init(){
    else{
     let frame=pending.querySelector('iframe');
     if(!frame||frame.dataset.cat!==selected){
-     frame=el('iframe',{title:cats[selected].name+' GPS dashboard','data-cat':selected,style:'width:100%;height:1500px;border:0;display:block',src:'index.html?tracker='+selected+'&embedded=1&view='+view+'&v=1.0.27'});
+     frame=el('iframe',{title:cats[selected].name+' GPS dashboard','data-cat':selected,style:'width:100%;height:1500px;border:0;display:block',src:'index.html?tracker='+selected+'&embedded=1&view='+view+'&v=1.0.31'});
      pending.replaceChildren(frame);
      frame.addEventListener('load',()=>{try{frame.contentWindow.showPage(view)}catch(e){}});
     }else{try{frame.contentWindow.showPage(view)}catch(e){}}
