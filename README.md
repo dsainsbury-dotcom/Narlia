@@ -1,8 +1,10 @@
 # Narlia's World
 
-Current app release: **v1.0.29** (6 December 2026).
+Current app release: **v1.0.33** (13 December 2026).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.29#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.33#litter-tray)
+
+Latest update: separate GPS histories and rolling seven-day infographic through 13 December; Amara 2.5 kg and Dante 3.2 kg recorded on 13 December. Dante’s neutering is scheduled for 14 December. Two new shared photos appear in both kitten profiles, with another new Dante photo. Narlia’s last recorded weight remains 2.7 kg on 2 December.
 
 The litter-tray section records deodorizer installation and replacement dates, the observed intervals and days since the latest change. The first recorded interval is 6 November to 6 December 2026: 30 days. Future changes are added after the owner supplies a replacement date. One interval does not establish an empty date or a replacement deadline.
 
