@@ -20,3 +20,8 @@ Processed `export (5)(2).gpx` on 23 August 2026: 43 uploaded fixes, 43 overlappi
 ## v1.0.34 — 15 December 2026
 
 Added owner-reported parasite treatment cards and dated journal entries for all three cats. Kitten tablet strength remains unverified; follow-up dates are provisional pending veterinary advice. Added a shared 14 December kitten photo to both galleries. Existing GPS histories and access gate preserved.
+
+
+## v1.0.35 — Pills & flea tracker
+
+Added a shared treatment tracker at #treatments, available from the Pills & flea tab, Our Cats and each profile’s treatment card. Includes cat/type filters, days since, separate history and provisional review countdowns. Dates are calendar days in Europe/London. Split tablet portions remain a single administration record per cat; unknown strengths and treatment details stay visible. New records are supplied in chat, as with the other trackers.
