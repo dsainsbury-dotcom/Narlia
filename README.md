@@ -15,3 +15,8 @@ The existing cat profiles, galleries, separate GPS dashboards, satellite maps an
 The following figures describe the old upload test only; they are not the current dashboard totals.
 
 Processed `export (5)(2).gpx` on 23 August 2026: 43 uploaded fixes, 43 overlapping timestamps, no new timestamps, 954 clean lifetime fixes and 5.48 km filtered movement at that time.
+
+
+## v1.0.34 — 15 December 2026
+
+Added owner-reported parasite treatment cards and dated journal entries for all three cats. Kitten tablet strength remains unverified; follow-up dates are provisional pending veterinary advice. Added a shared 14 December kitten photo to both galleries. Existing GPS histories and access gate preserved.
