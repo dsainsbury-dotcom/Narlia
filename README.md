@@ -25,3 +25,11 @@ Added owner-reported parasite treatment cards and dated journal entries for all 
 ## v1.0.35 — Pills & flea tracker
 
 Added a shared treatment tracker at #treatments, available from the Pills & flea tab, Our Cats and each profile’s treatment card. Includes cat/type filters, days since, separate history and provisional review countdowns. Dates are calendar days in Europe/London. Split tablet portions remain a single administration record per cat; unknown strengths and treatment details stay visible. New records are supplied in chat, as with the other trackers.
+
+
+## v1.0.36 — 20 December 2026
+
+Updated Dante to 3.3 kg and Amara to 2.7 kg, preserving dated history and refreshing both growth charts. Recorded Dante’s completed 14 December neutering and successful 16 December check-up. Added one new shared kitten photograph to both galleries after checking the full Auto Photos library.
+
+
+Added owner-confirmed Facebook and Instagram links for The Purrmese Pair to Our Cats and both kitten profiles, retaining the existing style. Instagram handle confirmed as thepurrmesepair.
