@@ -33,3 +33,8 @@ Updated Dante to 3.3 kg and Amara to 2.7 kg, preserving dated history and refres
 
 
 Added owner-confirmed Facebook and Instagram links for The Purrmese Pair to Our Cats and both kitten profiles, retaining the existing style. Instagram handle confirmed as thepurrmesepair.
+
+
+## v1.0.37 — 21 December 2026
+
+Added a new 21 December shared photograph of Dante and Amara to both profiles and their dated memories journals. Refreshed app/cache version consistently; existing styling, records, GPS data and access gate retained.

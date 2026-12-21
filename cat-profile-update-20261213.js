@@ -12,3 +12,7 @@ for(const [id,u] of Object.entries(updates)){const c=cats[id];if(!c)continue;con
 
 // Owner-confirmed public Facebook and Instagram profiles, 20 December 2026.
 window.NARLIA_SOCIAL_LINKS={name:'The Purrmese Pair — Dante & Amara',facebook:'https://www.facebook.com/profile.php?id=61597890503174',instagram:'https://www.instagram.com/thepurrmesepair/'};
+
+
+// Shared kitten photo captured on 21 December 2026. Source-library ID stays private.
+(()=>{'use strict';const cats=window.NARLIA_CAT_PROFILES;if(!cats)return;const photo={"src":"media/kittens-resting-together-2026-12-21.webp","caption":"Dante and Amara relaxing together in their bed · 21 Dec 2026","capturedAt":"2026-12-21","shared":true};for(const id of ['dante','amara']){const c=cats[id];if(!c)continue;c.gallery=c.gallery||[];if(!c.gallery.some(p=>p.src===photo.src))c.gallery.unshift({...photo});}})();
