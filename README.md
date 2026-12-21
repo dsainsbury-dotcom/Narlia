@@ -48,3 +48,8 @@ Removed the retired Kitten Watch camera page, all navigation/profile/GPS camera 
 ## v1.0.39 — litter care, 21 December 2026
 
 Recorded the owner's litter top-up and poo-bin emptying on 21 December. The top-up amount was not supplied, so it does not increase the measured-litter total. Existing 8 December entries retained, giving a 13-day interval for each tracker. Deodorizer and freshener records unchanged. Kitten Watch remains removed.
+
+
+## v1.0.40 — litter tracker cache correction, 21 December 2026
+
+The litter loader still requested its old fixed v1.0.32 URL, allowing returning browsers to display old records beside a newer app badge. The loader now derives its cache identifier from the current app version. Today's litter top-up and poo-bin emptying remain single records dated 21 December; no duplicate entries or quantity added. Camera remains removed.
