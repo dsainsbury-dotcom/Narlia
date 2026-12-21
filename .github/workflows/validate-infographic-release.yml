@@ -10,6 +10,9 @@ on:
       - 'live-bindings.js'
       - 'narlia-avatar-approved.js'
       - 'ui-runtime-fixes.js'
+      - 'cat-profiles-data.js'
+      - 'cat-profiles.js'
+      - 'cat-gps-directory.js'
       - 'index.html'
       - 'launch-20260825.html'
       - '.github/workflows/validate-infographic-release.yml'
@@ -28,6 +31,7 @@ jobs:
           node --check ui-runtime-fixes.js
           node --check cat-profiles-data.js
           node --check cat-profiles.js
+          node --check cat-gps-directory.js
           test -s media/auto-qIR9uBVa-F61gq-T_ySFK.webp
           test -s media/auto-K0gk8TsGuybltR6vWc1lr.webp
           grep -Fq 'data-scroll-gallery' cat-profiles.js
@@ -56,8 +60,12 @@ jobs:
           grep -Fq 'cat-profiles.js' index.html
           grep -Fq 'cat-profiles-data.js' launch-20260825.html
           grep -Fq 'cat-profiles.js' launch-20260825.html
-          grep -Eq '"youtubeUrl": "https://www[.]youtube[.]com/watch[?]v=[A-Za-z0-9_-]{11}"' cat-profiles-data.js
-          grep -Fq 'Kitten Watch' cat-profiles.js
+          # Kitten Watch was retired at the owner's request; prevent accidental restoration.
+          if grep -Eq 'kittenWatch|youtubeUrl' cat-profiles-data.js || \
+             grep -Eqi 'kitten-watch|Kitten Watch|youtube[.]com/iframe_api' cat-profiles.js cat-gps-directory.js; then
+            echo "Retired Kitten Watch camera code or configuration found"
+            exit 1
+          fi
           test -s media/auto-4XzG9XE1aI8yf6IQJT70R.webp
           test -s media/auto-vOwDOQEzw2Wv5x5Lqm6Hs.webp
           test -s media/auto-48xk9PA1KLDKk9OUHz5OX.webp
