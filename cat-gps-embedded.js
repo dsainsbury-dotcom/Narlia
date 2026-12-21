@@ -1,7 +1,7 @@
 // Use the existing dashboard renderer with only this cat's verified data.
 (()=>{
  'use strict';
- window.NARLIA_APP_VERSION='1.0.40';
+ window.NARLIA_APP_VERSION='1.0.41';
  const params=new URLSearchParams(location.search),cat=params.get('tracker');
  if(!['dante','amara'].includes(cat)||typeof DATA==='undefined')return;
  const heat=window.L?.HeatLayer?.prototype;

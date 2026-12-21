@@ -1,10 +1,10 @@
 # Narlia's World
 
-Current app release: **v1.0.33** (13 December 2026).
+Current app release: **v1.0.41** (21 December 2026).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.33#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.41#litter-tray)
 
-Latest update: separate GPS histories and rolling seven-day infographic through 13 December; Amara 2.5 kg and Dante 3.2 kg recorded on 13 December. Dante’s neutering is scheduled for 14 December. Two new shared photos appear in both kitten profiles, with another new Dante photo. Narlia’s last recorded weight remains 2.7 kg on 2 December.
+Latest update: Six selected 21 December photos added: five additions to Dante’s gallery, two to Amara’s, with the shared bed picture in both. The owner confirms the tunnel and teddy-bed photos are Dante. Earlier photos, dated journals, weights, medical events, GPS, food, litter and treatment records retained; Kitten Watch remains removed.
 
 The litter-tray section records deodorizer installation and replacement dates, the observed intervals and days since the latest change. The first recorded interval is 6 November to 6 December 2026: 30 days. Future changes are added after the owner supplies a replacement date. One interval does not establish an empty date or a replacement deadline.
 
@@ -53,3 +53,8 @@ Recorded the owner's litter top-up and poo-bin emptying on 21 December. The top-
 ## v1.0.40 — litter tracker cache correction, 21 December 2026
 
 The litter loader still requested its old fixed v1.0.32 URL, allowing returning browsers to display old records beside a newer app badge. The loader now derives its cache identifier from the current app version. Today's litter top-up and poo-bin emptying remain single records dated 21 December; no duplicate entries or quantity added. Camera remains removed.
+
+
+## v1.0.41 — evening photo update, 21 December 2026
+
+Six selected 21 December photos added: five additions to Dante’s gallery, two to Amara’s, with the shared bed picture in both. The owner confirms the tunnel and teddy-bed photos are Dante. Earlier photos, dated journals, weights, medical events, GPS, food, litter and treatment records retained; Kitten Watch remains removed.
