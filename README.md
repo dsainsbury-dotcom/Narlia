@@ -38,3 +38,8 @@ Added owner-confirmed Facebook and Instagram links for The Purrmese Pair to Our 
 ## v1.0.37 — 21 December 2026
 
 Added a new 21 December shared photograph of Dante and Amara to both profiles and their dated memories journals. Refreshed app/cache version consistently; existing styling, records, GPS data and access gate retained.
+
+
+## v1.0.38 — 21 December 2026
+
+Removed the retired Kitten Watch camera page, all navigation/profile/GPS camera links, YouTube player and offline/checking UI, unused camera styles and active stream configuration. Existing cat profiles, photo journals, family tree, GPS, weights, health history, food, treatment and litter trackers retained.

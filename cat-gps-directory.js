@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
 if(new URLSearchParams(location.search).get('embedded')==='1')return;
-const build='20261221-v1.0.37-photos',cats=window.NARLIA_CAT_PROFILES,gps=window.CAT_GPS_DATA;
+const build='20261221-v1.0.38-no-camera',cats=window.NARLIA_CAT_PROFILES,gps=window.CAT_GPS_DATA;
 const ids=['narlia','dante','amara'];
 const views=[
  ['infographic','Infographic','Recent and all-time activity will appear here after tracking starts.'],
@@ -64,8 +64,7 @@ function init(){
  heading.append(title,status);
  const profileButton=el('button',{'type':'button','class':'gps-link'},'View profile & photos');
  profileButton.onclick=()=>window.showPage(profile(selected));
- const watchButton=el('button',{'type':'button','class':'gps-link'},'Kitten Watch');watchButton.onclick=()=>window.showPage('kitten-watch');
- links.append(profileButton,watchButton);context.append(heading,links);shell.append(context);
+ links.append(profileButton);context.append(heading,links);shell.append(context);
  const tabs=el('div',{'id':'shared-gps-tabs','role':'tablist','aria-label':'GPS views'});
  const buttons=views.map(([id,label])=>{
   const b=nav.querySelector('[data-page="'+id+'"]');
@@ -99,7 +98,7 @@ function init(){
    else{
     let frame=pending.querySelector('iframe');
     if(!frame||frame.dataset.cat!==selected){
-     frame=el('iframe',{title:cats[selected].name+' GPS dashboard','data-cat':selected,style:'width:100%;height:1500px;border:0;display:block',src:'index.html?tracker='+selected+'&embedded=1&view='+view+'&v=1.0.37'});
+     frame=el('iframe',{title:cats[selected].name+' GPS dashboard','data-cat':selected,style:'width:100%;height:1500px;border:0;display:block',src:'index.html?tracker='+selected+'&embedded=1&view='+view+'&v=1.0.38'});
      pending.replaceChildren(frame);
      frame.addEventListener('load',()=>{try{frame.contentWindow.showPage(view)}catch(e){}});
     }else{try{frame.contentWindow.showPage(view)}catch(e){}}

@@ -1620,8 +1620,5 @@ window.NARLIA_CAT_PROFILES={
       "code": "MLLHPL",
       "public": true
     }
-  },
-  "kittenWatch": {
-    "youtubeUrl": "https://www.youtube.com/watch?v=JYi3p7YqbNI"
   }
 };
