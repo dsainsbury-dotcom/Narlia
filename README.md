@@ -43,3 +43,8 @@ Added a new 21 December shared photograph of Dante and Amara to both profiles an
 ## v1.0.38 — 21 December 2026
 
 Removed the retired Kitten Watch camera page, all navigation/profile/GPS camera links, YouTube player and offline/checking UI, unused camera styles and active stream configuration. Existing cat profiles, photo journals, family tree, GPS, weights, health history, food, treatment and litter trackers retained.
+
+
+## v1.0.39 — litter care, 21 December 2026
+
+Recorded the owner's litter top-up and poo-bin emptying on 21 December. The top-up amount was not supplied, so it does not increase the measured-litter total. Existing 8 December entries retained, giving a 13-day interval for each tracker. Deodorizer and freshener records unchanged. Kitten Watch remains removed.
