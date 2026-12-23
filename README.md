@@ -1,10 +1,10 @@
 # Narlia's World
 
-Current app release: **v1.0.41** (21 December 2026).
+Current app release: **v1.0.44** (23 December 2026).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.41#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.44#litter-tray)
 
-Latest update: Six selected 21 December photos added: five additions to Dante’s gallery, two to Amara’s, with the shared bed picture in both. The owner confirms the tunnel and teddy-bed photos are Dante. Earlier photos, dated journals, weights, medical events, GPS, food, litter and treatment records retained; Kitten Watch remains removed.
+Latest update: Three newly reviewed photos captured 21 December: two Amara clear-perch pictures and one Dante woven-bed picture. Earlier galleries, dated journals, weights, medical records and GPS retained. Preserved newer published food delivery (21 December, 84 portions plus one bag of litter) and 22 December 2.4 kg tray top-up. Kitten Watch remains removed.
 
 The litter-tray section records deodorizer installation and replacement dates, the observed intervals and days since the latest change. The first recorded interval is 6 November to 6 December 2026: 30 days. Future changes are added after the owner supplies a replacement date. One interval does not establish an empty date or a replacement deadline.
 
@@ -58,3 +58,8 @@ The litter loader still requested its old fixed v1.0.32 URL, allowing returning 
 ## v1.0.41 — evening photo update, 21 December 2026
 
 Six selected 21 December photos added: five additions to Dante’s gallery, two to Amara’s, with the shared bed picture in both. The owner confirms the tunnel and teddy-bed photos are Dante. Earlier photos, dated journals, weights, medical events, GPS, food, litter and treatment records retained; Kitten Watch remains removed.
+
+
+## v1.0.44 — photographs, 23 December 2026
+
+Three newly reviewed photos captured 21 December: two Amara clear-perch pictures and one Dante woven-bed picture. Earlier galleries, dated journals, weights, medical records and GPS retained. Preserved newer published food delivery (21 December, 84 portions plus one bag of litter) and 22 December 2.4 kg tray top-up. Kitten Watch remains removed.
