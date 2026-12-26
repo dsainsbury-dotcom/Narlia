@@ -4,5 +4,56 @@
       "date": "2026-12-02",
       "reason": "Narlia travelled to the vet with her owner. Exclude the whole day from GPS distance, range, maps, heatmaps, records and rolling infographic. Raw GPX retained privately in Google Drive."
     }
+  ],
+  "radialLimitM": 804.672,
+  "radialRule": "Owner confirmed: GPS fixes beyond half a mile from home, and the associated identified vet/owner transport or anomalous excursion, are not genuine roaming. Exclude from activity, distance, map and highlights; retain valid home fixes and private original source GPX. Do not discard entire days unless explicitly documented.",
+  "excludedIntervals": [
+    {
+      "cat": "dante",
+      "start": "2026-12-12T10:28:10Z",
+      "end": "2026-12-12T11:47:34Z",
+      "reason": "Synchronized excursion with Amara beyond half-mile radius; owner transport/non-roaming.",
+      "fixes": 17
+    },
+    {
+      "cat": "dante",
+      "start": "2026-12-16T11:16:10Z",
+      "end": "2026-12-16T12:08:07Z",
+      "reason": "Owner-identified Wednesday vet visit; outward/return transport, including near-home journey fixes.",
+      "fixes": 14
+    },
+    {
+      "cat": "amara",
+      "start": "2026-12-12T10:30:02Z",
+      "end": "2026-12-12T11:50:24Z",
+      "reason": "Synchronized excursion with Dante beyond half-mile radius; owner transport/non-roaming.",
+      "fixes": 15
+    },
+    {
+      "cat": "amara",
+      "start": "2026-12-16T11:18:16Z",
+      "end": "2026-12-16T12:10:43Z",
+      "reason": "Owner-identified Wednesday vet visit; outward/return transport, including near-home journey fixes.",
+      "fixes": 17
+    },
+    {
+      "cat": "narlia",
+      "start": "2026-11-06T17:41:14Z",
+      "end": "2026-11-06T17:51:12Z",
+      "reason": "Out-of-radius anomaly with return-to-home sequence; non-roaming.",
+      "fixes": 4
+    },
+    {
+      "cat": "narlia",
+      "start": "2026-12-04T13:36:18Z",
+      "end": "2026-12-04T14:13:38Z",
+      "reason": "Out-and-back excursion beyond the owner-confirmed half-mile radius; non-roaming.",
+      "fixes": 15
+    }
+  ],
+  "notes": [
+    "2026-12-14: reported Monday vet visit; the available records show home fixes only, so none removed.",
+    "2026-12-16: owner-confirmed Wednesday vet visit; synchronized outward/return traces identified for both kittens.",
+    "12 Dec synchronized kitten excursion and historical Narlia out-of-radius episodes are filtered as non-roaming; specific purpose not asserted."
   ]
 }

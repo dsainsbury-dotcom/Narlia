@@ -1,10 +1,10 @@
 # Narlia's World
 
-Current app release: **v1.0.44** (23 December 2026).
+Current app release: **v1.0.45** (26 December 2026).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.44#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.45#litter-tray)
 
-Latest update: Three newly reviewed photos captured 21 December: two Amara clear-perch pictures and one Dante woven-bed picture. Earlier galleries, dated journals, weights, medical records and GPS retained. Preserved newer published food delivery (21 December, 84 portions plus one bag of litter) and 22 December 2.4 kg tray top-up. Kitten Watch remains removed.
+Latest update: Imported and deduplicated all three GPX exports through 26 December, keeping valid home fixes and filtering identified vet/owner travel and anomalies under the owner's half-mile roaming rule. Rebuilt affected distance, range, maps, daily explorer, records and rolling-week metrics. Added two new Dante photographs from 24 December to his gallery and dated journal. Existing profiles, galleries, food, litter, treatment, weights, medical and tracker histories retained.
 
 The litter-tray section records deodorizer installation and replacement dates, the observed intervals and days since the latest change. The first recorded interval is 6 November to 6 December 2026: 30 days. Future changes are added after the owner supplies a replacement date. One interval does not establish an empty date or a replacement deadline.
 
@@ -63,3 +63,8 @@ Six selected 21 December photos added: five additions to Dante’s gallery, two 
 ## v1.0.44 — photographs, 23 December 2026
 
 Three newly reviewed photos captured 21 December: two Amara clear-perch pictures and one Dante woven-bed picture. Earlier galleries, dated journals, weights, medical records and GPS retained. Preserved newer published food delivery (21 December, 84 portions plus one bag of litter) and 22 December 2.4 kg tray top-up. Kitten Watch remains removed.
+
+
+## v1.0.45 — GPS activity cleanup and photographs, 26 December 2026
+
+Three verified Tractive exports span 6–26 December, overlapping the prior 13 December import. Existing timestamped records take precedence; duplicate timestamps are ignored. Added 272 genuine new fixes (Narlia 156, Dante 54, Amara 62). Valid home fixes on 14 and 16 December are retained; Monday's GPX contains no travel. Removed the identifiable Wednesday 16 December kitten vet journey, 31 new journey fixes, and 51 previously published non-roaming fixes across historical excursions (Narlia 6 November and 4 December, both kittens 12 December). Enforced owner-confirmed radial limit of 804.672 metres (half a mile), rather than limiting cumulative walking distance. Recorded cat-specific exclusions in gps-exclusions.json; original uploads remain in private Google Drive. No raw GPX or new unfiltered source data was published. All affected days, paths, history, records, highlights, totals and recent-week statistics recomputed; unrelated sections and earlier data preserved. Furthest genuine ranges: Narlia 210 m, Dante 8 m, Amara 5 m. Narlia's biggest normal movement day is 13 September, 0.81 km (existing 13 August tracker test remains excluded from normal behavioral records). Added two genuine Dante photographs taken 24 December (awake blanket portrait and sleeping close-up), with dated memories and no duplicate images. Existing photos, food/litter records, weights and other profile sections remain intact.
