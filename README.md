@@ -1,10 +1,10 @@
 # Narlia's World
 
-Current app release: **v1.0.45** (26 December 2026).
+Current app release: **v1.0.46** (26 December 2026).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.45#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.46#litter-tray)
 
-Latest update: Imported and deduplicated all three GPX exports through 26 December, keeping valid home fixes and filtering identified vet/owner travel and anomalies under the owner's half-mile roaming rule. Rebuilt affected distance, range, maps, daily explorer, records and rolling-week metrics. Added two new Dante photographs from 24 December to his gallery and dated journal. Existing profiles, galleries, food, litter, treatment, weights, medical and tracker histories retained.
+Latest update: Added owner-confirmed 26 December kitten weigh-ins: Dante 3.5 kg and Amara 2.8 kg; refreshed both growth charts, current summaries and journal entries; preserved all earlier measurements, including 20 December. The earlier v1.0.45 update on the same date: Imported and deduplicated all three GPX exports through 26 December, keeping valid home fixes and filtering identified vet/owner travel and anomalies under the owner's half-mile roaming rule. Rebuilt affected distance, range, maps, daily explorer, records and rolling-week metrics. Added two new Dante photographs from 24 December to his gallery and dated journal. Existing profiles, galleries, food, litter, treatment, weights, medical and tracker histories retained.
 
 The litter-tray section records deodorizer installation and replacement dates, the observed intervals and days since the latest change. The first recorded interval is 6 November to 6 December 2026: 30 days. Future changes are added after the owner supplies a replacement date. One interval does not establish an empty date or a replacement deadline.
 
@@ -68,3 +68,8 @@ Three newly reviewed photos captured 21 December: two Amara clear-perch pictures
 ## v1.0.45 — GPS activity cleanup and photographs, 26 December 2026
 
 Three verified Tractive exports span 6–26 December, overlapping the prior 13 December import. Existing timestamped records take precedence; duplicate timestamps are ignored. Added 272 genuine new fixes (Narlia 156, Dante 54, Amara 62). Valid home fixes on 14 and 16 December are retained; Monday's GPX contains no travel. Removed the identifiable Wednesday 16 December kitten vet journey, 31 new journey fixes, and 51 previously published non-roaming fixes across historical excursions (Narlia 6 November and 4 December, both kittens 12 December). Enforced owner-confirmed radial limit of 804.672 metres (half a mile), rather than limiting cumulative walking distance. Recorded cat-specific exclusions in gps-exclusions.json; original uploads remain in private Google Drive. No raw GPX or new unfiltered source data was published. All affected days, paths, history, records, highlights, totals and recent-week statistics recomputed; unrelated sections and earlier data preserved. Furthest genuine ranges: Narlia 210 m, Dante 8 m, Amara 5 m. Narlia's biggest normal movement day is 13 September, 0.81 km (existing 13 August tracker test remains excluded from normal behavioral records). Added two genuine Dante photographs taken 24 December (awake blanket portrait and sleeping close-up), with dated memories and no duplicate images. Existing photos, food/litter records, weights and other profile sections remain intact.
+
+
+## v1.0.46 — kitten weigh-ins, 26 December 2026
+
+Recorded the owner's new weights of 3.5 kg for Dante (+0.2 kg since 20 December) and 2.8 kg for Amara (+0.1 kg since 20 December), both after six days. Appended one dated weigh-in per kitten, preserving all eight prior weigh-ins; rebuilt both 1200 × 560 growth-chart images from all nine recorded measurements. Current profile cards, shared overview, chronological weight history and journal entries reflect the new data. Narlia's existing weight, all three GPS records and transport exclusions, photos, treatment, medical, food and litter data are unchanged.
