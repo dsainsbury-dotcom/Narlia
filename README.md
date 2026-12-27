@@ -1,10 +1,12 @@
 # Narlia's World
 
-Current app release: **v1.0.46** (26 December 2026).
+Current app release: **v1.0.47** (27 December 2026).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.46#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.47#litter-tray)
 
-Latest update: Added owner-confirmed 26 December kitten weigh-ins: Dante 3.5 kg and Amara 2.8 kg; refreshed both growth charts, current summaries and journal entries; preserved all earlier measurements, including 20 December. The earlier v1.0.45 update on the same date: Imported and deduplicated all three GPX exports through 26 December, keeping valid home fixes and filtering identified vet/owner travel and anomalies under the owner's half-mile roaming rule. Rebuilt affected distance, range, maps, daily explorer, records and rolling-week metrics. Added two new Dante photographs from 24 December to his gallery and dated journal. Existing profiles, galleries, food, litter, treatment, weights, medical and tracker histories retained.
+Latest update: Recorded the owner-confirmed 27 December full poo-bin emptying for Dante and Amara; six days since the previous emptying. All existing litter top-ups, measured amounts, freshener, deodorizer and unrelated data are unchanged.
+
+Previous update: Added owner-confirmed 26 December kitten weigh-ins: Dante 3.5 kg and Amara 2.8 kg; refreshed both growth charts, current summaries and journal entries; preserved all earlier measurements, including 20 December. The earlier v1.0.45 update on the same date: Imported and deduplicated all three GPX exports through 26 December, keeping valid home fixes and filtering identified vet/owner travel and anomalies under the owner's half-mile roaming rule. Rebuilt affected distance, range, maps, daily explorer, records and rolling-week metrics. Added two new Dante photographs from 24 December to his gallery and dated journal. Existing profiles, galleries, food, litter, treatment, weights, medical and tracker histories retained.
 
 The litter-tray section records deodorizer installation and replacement dates, the observed intervals and days since the latest change. The first recorded interval is 6 November to 6 December 2026: 30 days. Future changes are added after the owner supplies a replacement date. One interval does not establish an empty date or a replacement deadline.
 
@@ -73,3 +75,8 @@ Three verified Tractive exports span 6–26 December, overlapping the prior 13 D
 ## v1.0.46 — kitten weigh-ins, 26 December 2026
 
 Recorded the owner's new weights of 3.5 kg for Dante (+0.2 kg since 20 December) and 2.8 kg for Amara (+0.1 kg since 20 December), both after six days. Appended one dated weigh-in per kitten, preserving all eight prior weigh-ins; rebuilt both 1200 × 560 growth-chart images from all nine recorded measurements. Current profile cards, shared overview, chronological weight history and journal entries reflect the new data. Narlia's existing weight, all three GPS records and transport exclusions, photos, treatment, medical, food and litter data are unchanged.
+
+
+## v1.0.47 — litter care, 27 December 2026
+
+Recorded the shared poo bin being emptied because it was full. Previous 8 and 21 December entries retained; completed intervals are 13 and 6 days (average 9.5 days). No liner, litter refill or freshener change inferred. Existing galleries and records retained; recent photo search found no new confirmed cat photographs.
