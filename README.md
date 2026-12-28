@@ -1,10 +1,12 @@
 # Narlia's World
 
-Current app release: **v1.0.47** (27 December 2026).
+Current app release: **v1.0.48** (28 December 2026).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.47#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.48#litter-tray)
 
-Latest update: Recorded the owner-confirmed 27 December full poo-bin emptying for Dante and Amara; six days since the previous emptying. All existing litter top-ups, measured amounts, freshener, deodorizer and unrelated data are unchanged.
+Latest update: Selected four distinct genuine kitten photographs from 28 December: three solo Amara pictures and one shared Dante/Amara picture. All four appear in Amara’s gallery, and the shared picture also appears in Dante’s. Previous photos, weights, GPS and care records remain intact.
+
+Previous litter update: Recorded the owner-confirmed 27 December full poo-bin emptying for Dante and Amara; six days since the previous emptying. All existing litter top-ups, measured amounts, freshener, deodorizer and unrelated data are unchanged.
 
 Previous update: Added owner-confirmed 26 December kitten weigh-ins: Dante 3.5 kg and Amara 2.8 kg; refreshed both growth charts, current summaries and journal entries; preserved all earlier measurements, including 20 December. The earlier v1.0.45 update on the same date: Imported and deduplicated all three GPX exports through 26 December, keeping valid home fixes and filtering identified vet/owner travel and anomalies under the owner's half-mile roaming rule. Rebuilt affected distance, range, maps, daily explorer, records and rolling-week metrics. Added two new Dante photographs from 24 December to his gallery and dated journal. Existing profiles, galleries, food, litter, treatment, weights, medical and tracker histories retained.
 
@@ -80,3 +82,7 @@ Recorded the owner's new weights of 3.5 kg for Dante (+0.2 kg since 20 December)
 ## v1.0.47 — litter care, 27 December 2026
 
 Recorded the shared poo bin being emptied because it was full. Previous 8 and 21 December entries retained; completed intervals are 13 and 6 days (average 9.5 days). No liner, litter refill or freshener change inferred. Existing galleries and records retained; recent photo search found no new confirmed cat photographs.
+
+## v1.0.48 — curated kitten photographs, 28 December 2026
+
+Full connected photo-library date scan covering 27–28 December; fifteen genuine photos reviewed. Four selected, with three Amara solo photos and one shared photo, added to dated galleries and journals; no new verified Narlia photos. Unselected originals remain untouched. Existing gallery counts: Narlia 24, Dante 93, Amara 90.
