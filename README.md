@@ -1,10 +1,10 @@
 # Narlia's World
 
-Current app release: **v1.0.48** (28 December 2026).
+Current app release: **v1.0.49** (30 December 2026).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.48#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.49#litter-tray)
 
-Latest update: Selected four distinct genuine kitten photographs from 28 December: three solo Amara pictures and one shared Dante/Amara picture. All four appear in Amara’s gallery, and the shared picture also appears in Dante’s. Previous photos, weights, GPS and care records remain intact.
+Latest update: Three distinct genuine kitten photographs captured 28 and 30 December: two Dante bedroom portraits and one Amara pillow nap. All prior photos, weights, GPS and care records remain intact.
 
 Previous litter update: Recorded the owner-confirmed 27 December full poo-bin emptying for Dante and Amara; six days since the previous emptying. All existing litter top-ups, measured amounts, freshener, deodorizer and unrelated data are unchanged.
 
@@ -86,3 +86,7 @@ Recorded the shared poo bin being emptied because it was full. Previous 8 and 21
 ## v1.0.48 — curated kitten photographs, 28 December 2026
 
 Full connected photo-library date scan covering 27–28 December; fifteen genuine photos reviewed. Four selected, with three Amara solo photos and one shared photo, added to dated galleries and journals; no new verified Narlia photos. Unselected originals remain untouched. Existing gallery counts: Narlia 24, Dante 93, Amara 90.
+
+## v1.0.49 — curated kitten photographs, 30 December 2026
+
+Full connected library scan since the previous 28 December gallery update identified six new kitten photos. Three selected (two Dante, one Amara); near-duplicates and blur omitted, no new verified Narlia photo. Gallery counts: Narlia 24, Dante 95, Amara 91. Source IDs retained privately.
