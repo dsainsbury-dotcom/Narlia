@@ -1,10 +1,12 @@
 # Narlia's World
 
-Current app release: **v1.0.49** (30 December 2026).
+Current app release: **v1.0.50** (31 December 2026).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.49#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.50#litter-tray)
 
-Latest update: Three distinct genuine kitten photographs captured 28 and 30 December: two Dante bedroom portraits and one Amara pillow nap. All prior photos, weights, GPS and care records remain intact.
+Latest update: Owner-confirmed poo-bin emptying on 31 December, four days since the previous entry. Recorded gaps: 13, 6 and 4 days (average 7.7 days). Other care records, galleries, weights and GPS unchanged.
+
+Previous photo update: Three distinct genuine kitten photographs captured 28 and 30 December: two Dante bedroom portraits and one Amara pillow nap. All prior photos, weights, GPS and care records remain intact.
 
 Previous litter update: Recorded the owner-confirmed 27 December full poo-bin emptying for Dante and Amara; six days since the previous emptying. All existing litter top-ups, measured amounts, freshener, deodorizer and unrelated data are unchanged.
 
@@ -90,3 +92,7 @@ Full connected photo-library date scan covering 27–28 December; fifteen genuin
 ## v1.0.49 — curated kitten photographs, 30 December 2026
 
 Full connected library scan since the previous 28 December gallery update identified six new kitten photos. Three selected (two Dante, one Amara); near-duplicates and blur omitted, no new verified Narlia photo. Gallery counts: Narlia 24, Dante 95, Amara 91. Source IDs retained privately.
+
+## v1.0.50 — litter care, 31 December 2026
+
+Recorded poo-bin emptying on 31 December; no fullness, liner, litter top-up, freshener or deodorizer change inferred. The four emptying dates give three completed gaps of 13, 6 and 4 days (average 7.7 days).
