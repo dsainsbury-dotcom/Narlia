@@ -36,3 +36,5 @@ Any new cat-related input triggers a site update and publish. This includes GPX 
 - Litter maintenance: Darren confirmed on 2 January 2027 that every completed full clean and empty with full fresh-litter replacement must also record one poo-bin empty/change for that date. The tracker derives that row from completed deep-clean and full-replacement entries, deduplicating an existing same-day bin emptying. Planned work never counts as completed. Do not infer a litter quantity, liner replacement or deodorizer change that was not reported.
 
 - KatKin Scoop: one 4.5 kg bag was used after the full clean on 2 January 2027. Use one bag as a planning allowance for future full refills, respecting the MAX line; confirm actual amounts before logging new events. Keep historic PETKIT 14.4 kg separate from the KatKin refill and top-ups.
+
+- PETKIT air-purifying liquid refill stock: owner reported three spare 50 ml bottles after the 2 January 2027 change. Track dated confirmed stock separately from the bin freshener. Reconcile with explicit refill use or purchase; do not infer an unreported purchase or replacement.
