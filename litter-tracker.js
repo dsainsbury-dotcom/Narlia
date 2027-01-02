@@ -5,13 +5,14 @@ if(new URLSearchParams(location.search).get('embedded')==='1')return;
 // Unknown quantities never contribute to measured totals.
 const records=Object.freeze([
  Object.freeze({date:'2026-11-06',type:'installed',label:'First deodorizer installed'}),
- Object.freeze({date:'2026-12-06',type:'replaced',label:'Deodorizer replaced'})
+ Object.freeze({date:'2026-12-06',type:'replaced',label:'Deodorizer replaced'}),
+ Object.freeze({date:'2027-01-02',type:'replaced',label:'Tray deodorizer liquid replaced'})
 ]);
 const logs=Object.freeze({
  deodorizer:records,
  bin:Object.freeze([Object.freeze({date:'2026-12-08',type:'emptied',label:'Poo bin emptied'}),Object.freeze({date:'2026-12-21',type:'emptied',label:'Poo bin emptied'}),Object.freeze({date:'2026-12-27',type:'emptied',label:'Poo bin emptied (full)'}),Object.freeze({date:'2026-12-31',type:'emptied',label:'Poo bin emptied'})]),
  litter:Object.freeze([Object.freeze({date:'2026-12-08',type:'top-up',label:'Litter topped up',grams:1200}),Object.freeze({date:'2026-12-21',type:'top-up',label:'Litter topped up'}),Object.freeze({date:'2026-12-22',type:'top-up',label:'Litter topped up',grams:2400})]),
- freshener:Object.freeze([Object.freeze({date:'2026-12-03',type:'replaced',label:'Poo-bin freshener changed'})]),
+ freshener:Object.freeze([Object.freeze({date:'2026-12-03',type:'replaced',label:'Poo-bin freshener changed'}),Object.freeze({date:'2027-01-02',type:'replaced',label:'Waste-bin deodorizer replaced'})]),
  deepClean:Object.freeze([Object.freeze({date:'2027-01-02',type:'deep-clean',label:'Deep clean of PETKIT PuraMax 2',status:'planned'})]),
  fullReplacement:Object.freeze([Object.freeze({date:'2027-01-02',type:'full-replacement',label:'Remove all old litter and refill with fresh litter',status:'planned'})])
 });

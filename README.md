@@ -1,10 +1,12 @@
 # Narlia's World
 
-Current app release: **v1.0.51** (2 January 2027).
+Current app release: **v1.0.52** (2 January 2027).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.51#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.52#litter-tray)
 
-Latest update: dedicated deep-clean and full litter replacement logs; both planned for 2 January, pending confirmation. Official PETKIT illustrated manual and video included. Previous bin, litter, freshener and deodorizer records preserved. Added a selected shared kitten photo from 30 December; weights and GPS unchanged.
+Latest update: owner confirmed tray deodorizer liquid and waste-bin deodorizer replaced on 2 January. New intervals: 27 days since 6 December liquid change; 30 days since 3 December bin change. Deep-clean and full litter replacement remain planned.
+
+Previous update: dedicated deep-clean and full litter replacement logs; both planned for 2 January, pending confirmation. Official PETKIT illustrated manual and video included. Previous bin, litter, freshener and deodorizer records preserved. Added a selected shared kitten photo from 30 December; weights and GPS unchanged.
 
 Previous photo update: Three distinct genuine kitten photographs captured 28 and 30 December: two Dante bedroom portraits and one Amara pillow nap. All prior photos, weights, GPS and care records remain intact.
 
@@ -101,3 +103,8 @@ Recorded poo-bin emptying on 31 December; no fullness, liner, litter top-up, fre
 ## v1.0.51 — 2 January 2027
 
 Added two separate maintenance logs for deep cleans and full litter replacements. Recorded owner-reported plans for 2 January without treating them as completed or adding a measured refill. Includes the official model-specific cleaning video and illustrated manual, reassembly/safety notes. Full connected library date-range check identified one selected shared photo from late 30 December. Existing history preserved.
+
+
+## v1.0.52 — 2 January 2027
+
+Recorded both owner-confirmed deodorizer changes separately: tray liquid and waste-bin deodorizer. Existing bin and litter records and planned deep-clean/full replacement retained; no quantity or other action inferred. No new photo matches since previous release scan.
