@@ -8,13 +8,26 @@ const records=Object.freeze([
  Object.freeze({date:'2026-12-06',type:'replaced',label:'Deodorizer replaced'}),
  Object.freeze({date:'2027-01-02',type:'replaced',label:'Tray deodorizer liquid replaced'})
 ]);
+// A confirmed full clean and complete litter replacement on the same date
+// also confirms a bin empty/change. Keep one bin emptying per such date.
+const deepCleans=Object.freeze([Object.freeze({date:'2027-01-02',type:'deep-clean',label:'Deep clean of PETKIT PuraMax 2',status:'completed'})]);
+const fullReplacements=Object.freeze([Object.freeze({date:'2027-01-02',type:'full-replacement',label:'All old litter removed and replaced with fresh litter',status:'completed'})]);
+const binRecords=Object.freeze([Object.freeze({date:'2026-12-08',type:'emptied',label:'Poo bin emptied'}),Object.freeze({date:'2026-12-21',type:'emptied',label:'Poo bin emptied'}),Object.freeze({date:'2026-12-27',type:'emptied',label:'Poo bin emptied (full)'}),Object.freeze({date:'2026-12-31',type:'emptied',label:'Poo bin emptied'})]);
+function withFullCleanBinChanges(bin,cleans,replacements){
+ const out=[...bin];
+ const dates=new Set(cleans.filter(r=>r.status==='completed').map(r=>r.date));
+ for(const r of replacements){
+  if(r.status==='completed'&&dates.has(r.date)&&!out.some(b=>b.date===r.date&&b.status!=='planned'&&b.type==='emptied'))out.push(Object.freeze({date:r.date,type:'emptied',label:'Poo bin emptied / changed during full clean',status:'completed'}));
+ }
+ return Object.freeze(out);
+}
 const logs=Object.freeze({
  deodorizer:records,
- bin:Object.freeze([Object.freeze({date:'2026-12-08',type:'emptied',label:'Poo bin emptied'}),Object.freeze({date:'2026-12-21',type:'emptied',label:'Poo bin emptied'}),Object.freeze({date:'2026-12-27',type:'emptied',label:'Poo bin emptied (full)'}),Object.freeze({date:'2026-12-31',type:'emptied',label:'Poo bin emptied'})]),
+ bin:withFullCleanBinChanges(binRecords,deepCleans,fullReplacements),
  litter:Object.freeze([Object.freeze({date:'2026-12-08',type:'top-up',label:'Litter topped up',grams:1200}),Object.freeze({date:'2026-12-21',type:'top-up',label:'Litter topped up'}),Object.freeze({date:'2026-12-22',type:'top-up',label:'Litter topped up',grams:2400})]),
  freshener:Object.freeze([Object.freeze({date:'2026-12-03',type:'replaced',label:'Poo-bin freshener changed'}),Object.freeze({date:'2027-01-02',type:'replaced',label:'Waste-bin deodorizer replaced'})]),
- deepClean:Object.freeze([Object.freeze({date:'2027-01-02',type:'deep-clean',label:'Deep clean of PETKIT PuraMax 2',status:'planned'})]),
- fullReplacement:Object.freeze([Object.freeze({date:'2027-01-02',type:'full-replacement',label:'Remove all old litter and refill with fresh litter',status:'planned'})])
+ deepClean:deepCleans,
+ fullReplacement:fullReplacements
 });
 const day=s=>Date.parse(s+'T00:00:00Z');
 const fmt=s=>new Date(day(s)).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
@@ -31,7 +44,7 @@ function summarize(events,today=londonToday()){
 }
 const summary=(today=londonToday())=>summarize(records,today);
 const trackerInfo=[
- {id:'bin',title:'Poo bin',description:'For the tray shared by Dante and Amara. Emptying the bin and changing the liner can be logged separately.',empty:'No bin activity recorded yet.'},
+ {id:'bin',title:'Poo bin',description:'For the tray shared by Dante and Amara. Confirmed full cleans with complete litter replacement also log a bin change, once per date. Liner replacement can still be logged separately.',empty:'No bin activity recorded yet.'},
  {id:'litter',title:'Litter top-ups',description:'Log a top-up whenever the litter gets low. Include the amount if you know it; an unmeasured top-up still gets a date.',empty:'No litter top-ups recorded yet.'},
  {id:'deepClean',title:'Deep cleans',description:'Full dismantling, washing and reassembly of the PETKIT PuraMax 2. Planned cleans do not count until confirmed.',empty:'No deep cleans recorded yet.'},
  {id:'fullReplacement',title:'Full litter replacements',description:'Track complete changes of litter separately from top-ups. Record the fresh litter amount if measured.',empty:'No full litter replacements recorded yet.'},
@@ -50,9 +63,9 @@ function renderTracker(meta){
  }).reverse().join('')}</ol>`:`<p class="cat-muted lt-empty">${meta.empty}</p>`;
  const measure=(meta.id==='litter'||meta.id==='fullReplacement')?`<div class="cat-line"><span>Measured litter added</span><b>${s.measuredCount?kg(s.grams):'None measured'}</b></div>${s.measuredCount<s.recordCount?`<p class="cat-muted lt-note">Total excludes ${s.recordCount-s.measuredCount} unmeasured change(s).</p>`:''}`:'';
  const gap=meta.id==='deodorizer'&&s.completedIntervals===1?'First recorded interval':'Average gap';
- return `<section class="cat-panel lt-tracker" id="litter-${meta.id}" aria-labelledby="litter-${meta.id}-title"><h3 id="litter-${meta.id}-title">${meta.title}</h3><p>${meta.description}</p><div class="cat-line"><span>Last logged</span><b>${s.latest?fmt(s.latest):'Not recorded'}</b></div><div class="cat-line"><span>Time since last entry</span><b>${s.elapsedDays===null?'Not yet known':days(s.elapsedDays)}</b></div><div class="cat-line"><span>${gap}</span><b>${avg}</b></div>${measure}<h4>History</h4>${history}</section>`;
+ return `<section class="cat-panel lt-tracker" id="litter-${meta.id}" aria-labelledby="litter-${meta.id}-title"><h3 id="litter-${meta.id}-title">${meta.title}</h3><p>${meta.description}</p><div class="cat-line"><span>${meta.id==='deepClean'||meta.id==='fullReplacement'?'Last completed':'Last logged'}</span><b>${s.latest?fmt(s.latest):'Not recorded'}</b></div><div class="cat-line"><span>Time since last entry</span><b>${s.elapsedDays===null?'Not yet known':days(s.elapsedDays)}</b></div><div class="cat-line"><span>${gap}</span><b>${avg}</b></div>${measure}<h4>History</h4>${history}</section>`;
 }
-window.NARLIA_LITTER_TRACKER={records,logs,summary,summarize};
+window.NARLIA_LITTER_TRACKER={records,logs,summary,summarize,withFullCleanBinChanges};
 function init(){
  if(document.getElementById('litter-tray'))return;
  const main=document.querySelector('main'),nav=document.querySelector('nav');
@@ -69,7 +82,7 @@ function init(){
  overview.querySelector('button').onclick=()=>window.showPage('litter-tray');document.querySelector('#cats .cat-cards')?.after(overview);
  function render(){
   page.dataset.day=londonToday();
-  page.innerHTML=`<div class="cat-kicker">Household care · Dante &amp; Amara</div><h2 class="cat-head">Litter-tray trackers</h2><p class="cat-lede">Six separate logs for maintenance, supplies and cleaning intervals. Planned actions are kept separate from completed history.</p><div class="lt-layout">${trackerInfo.map(renderTracker).join('')}</div><section class="cat-panel lt-entry-help" id="litter-cleaning-guide"><h3>PETKIT PuraMax 2 · deep-clean guide</h3><p><a href="https://www.youtube.com/watch?v=3hx0biUujkM" target="_blank" rel="noopener noreferrer">Official PETKIT cleaning video</a> · <a href="https://instructions.petkit.com/App%20Manual/T4-2/20260202/T4-2_User%20Manual_EN_V1.3_20260202.pdf#page=18" target="_blank" rel="noopener noreferrer">Illustrated manual, pages 18–25</a></p><ol><li>Keep cats away; install the magnetic litter remover and run Empty litter in the app. Remove the litter remover afterwards. Switch off and unplug before taking the unit apart.</li><li>Turn the side cover anticlockwise, flex the sifter free, and pull out the litter pad by its handle. Lift off the magnetic side cover, undo the cylinder buckle and lift out the drum.</li><li>Brush and rinse the drum and sifter. Clean the litter pad with water and a soft cloth; avoid hard scrubbing. Wipe the base with a damp paper towel and the proximity sensor with a soft cloth. Never rinse or soak the powered base.</li><li>Avoid alcohol, disinfectants, bleach and non-neutral cleaners. Allow all parts to dry completely before reassembling.</li><li>Replace and latch the drum. Fit the pad into its grooves with the arrows aligned and green edge fully hidden; fit both ends of the sifter as shown in the manual. Refit the covers. Add fresh litter below MAX and level it; check the device functions correctly while cats are away.</li></ol><p class="cat-muted lt-note">Manufacturer guidance: cats under six months or below 1.5 kg are not recommended to use this device; keep automatic cleaning disabled with kitten mode and supervise manual cycles. Source: PETKIT manual, sections 4.6, 5 and 9.</p></section><section class="cat-panel lt-entry-help"><h3>Log the next change</h3><p>Tell Linda in chat what you did and when. For a litter top-up or complete replacement, include the amount if measured. Confirm completed deep cleans and replacements to start their elapsed-day history.</p></section>`;
+  page.innerHTML=`<div class="cat-kicker">Household care · Dante &amp; Amara</div><h2 class="cat-head">Litter-tray trackers</h2><p class="cat-lede">Six separate logs for maintenance, supplies and cleaning intervals. Planned actions are kept separate from completed history.</p><div class="lt-layout">${trackerInfo.map(renderTracker).join('')}</div><section class="cat-panel lt-entry-help" id="litter-cleaning-guide"><h3>PETKIT PuraMax 2 · deep-clean guide</h3><p><a href="https://www.youtube.com/watch?v=3hx0biUujkM" target="_blank" rel="noopener noreferrer">Official PETKIT cleaning video</a> · <a href="https://instructions.petkit.com/App%20Manual/T4-2/20260202/T4-2_User%20Manual_EN_V1.3_20260202.pdf#page=18" target="_blank" rel="noopener noreferrer">Illustrated manual, pages 18–25</a></p><ol><li>Keep cats away; install the magnetic litter remover and run Empty litter in the app. Remove the litter remover afterwards. Switch off and unplug before taking the unit apart.</li><li>Turn the side cover anticlockwise, flex the sifter free, and pull out the litter pad by its handle. Lift off the magnetic side cover, undo the cylinder buckle and lift out the drum.</li><li>Brush and rinse the drum and sifter. Clean the litter pad with water and a soft cloth; avoid hard scrubbing. Wipe the base with a damp paper towel and the proximity sensor with a soft cloth. Never rinse or soak the powered base.</li><li>Avoid alcohol, disinfectants, bleach and non-neutral cleaners. Allow all parts to dry completely before reassembling.</li><li>Replace and latch the drum. Fit the pad into its grooves with the arrows aligned and green edge fully hidden; fit both ends of the sifter as shown in the manual. Refit the covers. Add fresh litter below MAX and level it; check the device functions correctly while cats are away.</li></ol><p class="cat-muted lt-note">Manufacturer guidance: cats under six months or below 1.5 kg are not recommended to use this device; keep automatic cleaning disabled with kitten mode and supervise manual cycles. Source: PETKIT manual, sections 4.6, 5 and 9.</p></section><section class="cat-panel lt-entry-help"><h3>Log the next change</h3><p>Tell Linda in chat what you did and when. For a litter top-up or complete replacement, include the amount if measured. Confirm completed deep cleans and replacements to start their elapsed-day history. A completed full clean and complete litter replacement also logs a poo-bin change automatically.</p></section>`;
  }
  render();
  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&summary().today!==page.dataset.day)render();});
