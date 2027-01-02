@@ -1,10 +1,12 @@
 # Narlia's World
 
-Current app release: **v1.0.57** (2 January 2027).
+Current app release: **v1.0.58** (2 January 2027).
 
 [Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.57#litter-tray)
 
-Latest update: added three separate water bowl maintenance trackers. Owner confirmed cleaning, pump recharge and filter replacement on 2 January, each recorded once; intervals will be calculated from subsequent records. All litter and other records preserved.
+Latest update: four spare water pump filter packs reported after the 2 January filter change; pack contents not confirmed.
+
+Previous update: added three separate water bowl maintenance trackers. Owner confirmed cleaning, pump recharge and filter replacement on 2 January, each recorded once; intervals will be calculated from subsequent records. All litter and other records preserved.
 
 Previous update: owner reported three spare PETKIT air-purifying liquid refill bottles remaining after the 2 January change. Stock shows the confirmed dated snapshot, separate from the waste-bin freshener.
 

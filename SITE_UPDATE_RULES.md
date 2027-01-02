@@ -40,3 +40,5 @@ Any new cat-related input triggers a site update and publish. This includes GPX 
 - PETKIT air-purifying liquid refill stock: owner reported three spare 50 ml bottles after the 2 January 2027 change. Track dated confirmed stock separately from the bin freshener. Reconcile with explicit refill use or purchase; do not infer an unreported purchase or replacement.
 
 - Water bowl maintenance: on 2 January 2027 Darren confirmed the water bowl was cleaned, pump recharged and filters changed. Keep three separate dated histories in the Litter & Water tracker. Record only confirmed work, no invented earlier dates or filter quantities; derive elapsed days and actual intervals.
+
+- Water pump filter stock: four spare packs reported 2 January 2027 after filter changes. Track packs, not individual filters, until pack contents are confirmed.
