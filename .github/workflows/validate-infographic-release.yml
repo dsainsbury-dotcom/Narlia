@@ -12,6 +12,11 @@ on:
       - 'ui-runtime-fixes.js'
       - 'cat-profiles-data.js'
       - 'cat-profiles.js'
+      - 'katkin-tracker.js'
+      - 'cat-gps-embedded.js'
+      - 'version-badge.js'
+      - 'litter-tracker.js'
+      - 'scripts/validate-release-coherence.cjs'
       - 'cat-gps-directory.js'
       - 'index.html'
       - 'launch-20260825.html'
@@ -102,3 +107,6 @@ jobs:
           test -n "$index_build"
           test "$index_build" = "$launch_build"
           echo "Current dashboard wiring and approved avatar validated: $index_build"
+
+      - name: Verify release metadata and litter tracker coherence
+        run: node scripts/validate-release-coherence.cjs

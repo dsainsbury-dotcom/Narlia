@@ -1,10 +1,12 @@
 # Narlia's World
 
-Current app release: **v1.0.53** (2 January 2027).
+Current app release: **v1.0.54** (2 January 2027).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.53#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.54#litter-tray)
 
-Latest update: Darren confirmed the deep clean and complete fresh-litter replacement on 2 January. The poo-bin change is automatically recorded for the same date, without duplication. All three now show a completed date of 2 January; no amount supplied.
+Latest update: fixed the stale version override and duplicate litter loader; release version now comes from the launch build only. Confirmed 14.4 kg PETKIT litter used across six 2.4 kg bags, then switched to KatKin Scoop (4.5 kg bags) on 2 January. Aggregate recorded separately from measured top-ups; initial KatKin refill quantity still unknown.
+
+Previous update: Darren confirmed the deep clean and complete fresh-litter replacement on 2 January. The poo-bin change is automatically recorded for the same date, without duplication. All three now show a completed date of 2 January; no amount supplied.
 
 Previous update: owner confirmed tray deodorizer liquid and waste-bin deodorizer replaced on 2 January. New intervals: 27 days since 6 December liquid change; 30 days since 3 December bin change. Deep-clean and full litter replacement were still planned at that release.
 
@@ -115,3 +117,8 @@ Recorded both owner-confirmed deodorizer changes separately: tray liquid and was
 ## v1.0.53 — 2 January 2027
 
 Completed the two planned entries in place following owner confirmation, added the associated poo-bin empty/change automatically according to Darren’s standing instruction, and clarified completed-date labels. Bin gaps 13, 6, 4 and 2 days (average 6.25 days); other care history, photos, GPS and weights preserved. No measured litter amount inferred.
+
+
+## v1.0.54 — 2 January 2027
+
+The KatKin tracker was overriding the badge to v1.0.47 after one second, and could load a second litter-tracker script at an old cache key. Removed these overrides, old embedded GPS version and fixed profile text. Both launchers now publish a single release metadata object and exactly one version badge and litter tracker; all relevant UI reads from that source. Added owner-confirmed PETKIT usage aggregate and KatKin brand change. No duplicate top-up or inferred refill amount.
