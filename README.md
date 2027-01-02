@@ -1,10 +1,10 @@
 # Narlia's World
 
-Current app release: **v1.0.50** (31 December 2026).
+Current app release: **v1.0.51** (2 January 2027).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.50#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.51#litter-tray)
 
-Latest update: Owner-confirmed poo-bin emptying on 31 December, four days since the previous entry. Recorded gaps: 13, 6 and 4 days (average 7.7 days). Other care records, galleries, weights and GPS unchanged.
+Latest update: dedicated deep-clean and full litter replacement logs; both planned for 2 January, pending confirmation. Official PETKIT illustrated manual and video included. Previous bin, litter, freshener and deodorizer records preserved. Added a selected shared kitten photo from 30 December; weights and GPS unchanged.
 
 Previous photo update: Three distinct genuine kitten photographs captured 28 and 30 December: two Dante bedroom portraits and one Amara pillow nap. All prior photos, weights, GPS and care records remain intact.
 
@@ -96,3 +96,8 @@ Full connected library scan since the previous 28 December gallery update identi
 ## v1.0.50 — litter care, 31 December 2026
 
 Recorded poo-bin emptying on 31 December; no fullness, liner, litter top-up, freshener or deodorizer change inferred. The four emptying dates give three completed gaps of 13, 6 and 4 days (average 7.7 days).
+
+
+## v1.0.51 — 2 January 2027
+
+Added two separate maintenance logs for deep cleans and full litter replacements. Recorded owner-reported plans for 2 January without treating them as completed or adding a measured refill. Includes the official model-specific cleaning video and illustrated manual, reassembly/safety notes. Full connected library date-range check identified one selected shared photo from late 30 December. Existing history preserved.
