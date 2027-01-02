@@ -1,10 +1,12 @@
 # Narlia's World
 
-Current app release: **v1.0.56** (2 January 2027).
+Current app release: **v1.0.57** (2 January 2027).
 
-[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.54#litter-tray)
+[Open the app](https://dsainsbury-dotcom.github.io/Narlia/) · [Litter tray](https://dsainsbury-dotcom.github.io/Narlia/?v=1.0.57#litter-tray)
 
-Latest update: owner reported three spare PETKIT air-purifying liquid refill bottles remaining after the 2 January change. Stock shows the confirmed dated snapshot, separate from the waste-bin freshener.
+Latest update: added three separate water bowl maintenance trackers. Owner confirmed cleaning, pump recharge and filter replacement on 2 January, each recorded once; intervals will be calculated from subsequent records. All litter and other records preserved.
+
+Previous update: owner reported three spare PETKIT air-purifying liquid refill bottles remaining after the 2 January change. Stock shows the confirmed dated snapshot, separate from the waste-bin freshener.
 
 Previous update: confirmed the 2 January full refill used one entire 4.5 kg KatKin Scoop bag. The completed replacement now records 4.5 kg; budget one bag per deep clean, subject to the MAX fill line. PETKIT historic 14.4 kg remains separate, as do measured top-ups.
 

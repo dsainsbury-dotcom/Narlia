@@ -38,3 +38,5 @@ Any new cat-related input triggers a site update and publish. This includes GPX 
 - KatKin Scoop: one 4.5 kg bag was used after the full clean on 2 January 2027. Use one bag as a planning allowance for future full refills, respecting the MAX line; confirm actual amounts before logging new events. Keep historic PETKIT 14.4 kg separate from the KatKin refill and top-ups.
 
 - PETKIT air-purifying liquid refill stock: owner reported three spare 50 ml bottles after the 2 January 2027 change. Track dated confirmed stock separately from the bin freshener. Reconcile with explicit refill use or purchase; do not infer an unreported purchase or replacement.
+
+- Water bowl maintenance: on 2 January 2027 Darren confirmed the water bowl was cleaned, pump recharged and filters changed. Keep three separate dated histories in the Litter & Water tracker. Record only confirmed work, no invented earlier dates or filter quantities; derive elapsed days and actual intervals.
